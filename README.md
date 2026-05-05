@@ -19,3 +19,4 @@ This project implements JWT-based authentication using FastAPI.
 ```bash
 pip install -r requirements.txt
 uvicorn main:app --reload
+Added JWT authentication project
