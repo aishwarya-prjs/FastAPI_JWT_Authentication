@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hide secrets
 .env
 
@@ -21,3 +22,10 @@ Thumbs.db
 
 # Logs
 *.log
+=======
+venv/
+__pycache__/
+*.pyc
+*.db
+.env
+>>>>>>> f65aa265a99805f6eae471717e336cbc456930c0
